@@ -1,0 +1,105 @@
+body{
+    background-image: url(foto.jpg);
+}
+
+#DarthVader{
+    font-size: 50px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-shadow: 10px 25px 30px rgb(253, 142, 51), 0 0 20px rgb(250, 192, 84), 2px 2px 6px black;
+}
+
+#Luke{
+    font-size: 50px;
+    font-style: italic;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-shadow: 10px 25px 30px rgb(253, 142, 51), 0 0 20px rgb(250, 192, 84), 2px 2px 6px black;
+}
+
+.Imperio{
+    background-color: rgb(116, 1, 1);
+    border-radius: 5%;
+}
+
+.Rebeldes{
+    background-color: rgb(2, 2, 102);
+    border-radius: 5%;
+}
+
+.Soldados{
+    border-style: dashed;
+    border-color:  rgb(255, 234, 165);
+    letter-spacing: 8px;
+    color: rgb(255, 254, 248);
+    margin: 5%;
+
+    /*También personalizo que queden centrados */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center; 
+}
+
+.apoyo{
+    text-align: center;
+    color: rgb(255, 234, 165);
+    font-size: 30px;
+}
+
+#Droides{
+    display: flex;
+    justify-content: center;
+    gap: 10px;  
+    padding: 10px; 
+}
+
+.Naves{
+    text-transform: uppercase;
+}
+
+/* PERSONALIZADO POR MI FUERA DE LA CONSIGNA PRINCIPAL*/
+
+.titulos{
+    font-size: 60px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    text-shadow: 10px 25px 30px rgb(255, 156, 76), 0 0 20px rgb(250, 192, 84), 2px 2px 6px black;
+    color: rgb(255, 234, 165);
+    text-align: center;
+}
+
+.textos{
+    font-size: 25px;
+    color: rgb(255, 234, 165);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 4px;
+}
+
+#starwars{
+    margin:0 auto;
+    display:block;
+}
+
+#x-wing{
+    margin:0 auto;
+    display:block;
+}
+
+#tanque{
+    border-radius: 10%;
+}
+
+
+header{
+  background-color: rgba(2, 2, 102, 0.733);
+  font-size: 30px;
+  color: rgb(245, 235, 204);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+  
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
